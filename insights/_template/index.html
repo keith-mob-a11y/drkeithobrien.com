@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<!--
+  INSIGHT ARTICLE TEMPLATE
+  ========================
+  To publish a new article:
+    1. Copy this folder to insights/<slug>/ (lowercase, hyphenated, no dates in the slug).
+    2. Replace every {{PLACEHOLDER}}. Search for '{{' before you push; none should remain.
+    3. Delete the robots noindex line below once the article is final. Keep it while drafting.
+    4. Add the URL to sitemap.xml with a lastmod, and a line to llms.txt under a 'Writing' heading.
+    5. Every number needs a source in the Sources list. Every story needs a cleared
+       Story_Bank entry. No invented quotes, clients or anecdotes.
+
+  This folder starts with an underscore, so GitHub Pages (Jekyll) does not publish it.
+  Paths are root-absolute (/styles.css, /assets/...) because the page lives two levels down.
+-->
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex"><!-- DELETE when the article is final -->
+  <title>{{TITLE}} | Dr Keith O'Brien</title>
+  <meta name="description" content="{{DESCRIPTION: one sentence, under 155 characters, that answers the question the title asks}}">
+  <link rel="canonical" href="https://drkeithobrien.com/insights/{{SLUG}}/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://drkeithobrien.com/insights/{{SLUG}}/">
+  <meta property="og:title" content="{{TITLE}}">
+  <meta property="og:description" content="{{DESCRIPTION}}">
+  <meta property="og:image" content="https://drkeithobrien.com/assets/og-image.png">
+  <meta property="article:published_time" content="{{YYYY-MM-DD}}">
+  <meta property="article:author" content="https://www.linkedin.com/in/keithmobrien/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://drkeithobrien.com/assets/og-image.png">
+
+  <!-- Article schema. The author and publisher point at the Person node on the homepage,
+       so search and answer engines join this article to the same entity. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://drkeithobrien.com/insights/{{SLUG}}/#article",
+        "headline": "{{TITLE}}",
+        "description": "{{DESCRIPTION}}",
+        "url": "https://drkeithobrien.com/insights/{{SLUG}}/",
+        "mainEntityOfPage": "https://drkeithobrien.com/insights/{{SLUG}}/",
+        "datePublished": "{{YYYY-MM-DD}}",
+        "dateModified": "{{YYYY-MM-DD}}",
+        "inLanguage": "en-GB",
+        "author": { "@id": "https://drkeithobrien.com/#keith" },
+        "publisher": { "@id": "https://drkeithobrien.com/#keith" },
+        "isPartOf": { "@id": "https://drkeithobrien.com/#website" },
+        "image": "https://drkeithobrien.com/assets/og-image.png",
+        "citation": [
+          "{{FULL REFERENCE 1, matching the Sources list}}",
+          "{{FULL REFERENCE 2}}"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://drkeithobrien.com/" },
+          { "@type": "ListItem", "position": 2, "name": "{{TITLE}}", "item": "https://drkeithobrien.com/insights/{{SLUG}}/" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preload" href="/assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+
+  <!-- Cloudflare Web Analytics: cookie-free, no consent banner required. -->
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ed7b60b5332044b8bb33d2472e0bb840"}'></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <div class="wrap nav-inner">
+    <a class="nav-name" href="/">Dr Keith O'Brien</a>
+    <nav class="nav-links" id="nav-links" aria-label="Site">
+      <a href="/#about">About</a>
+      <a href="/#approach">Approach</a>
+      <a href="/#fees">Fees</a>
+      <a href="/#faq">FAQ</a>
+      <a class="btn btn-small" href="https://calendar.app.google/C1CwyNU5dZQMs4tZA" target="_blank" rel="noopener noreferrer">Book a call</a>
+    </nav>
+    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <article class="article">
+
+    <header class="article-head">
+      <div class="wrap article-measure">
+        <p class="eyebrow"><a href="/">Home</a> &middot; Insight</p>
+        <h1>{{TITLE}}</h1>
+        <p class="article-standfirst">{{STANDFIRST: two sentences. The question, then why it matters to the reader. No answer yet.}}</p>
+        <p class="article-meta">
+          By Dr Keith O'Brien &middot;
+          <time datetime="{{YYYY-MM-DD}}">{{D Month YYYY}}</time> &middot;
+          {{N}} min read
+        </p>
+      </div>
+    </header>
+
+    <div class="wrap article-measure prose">
+
+      <!-- Short answer first. Answer engines and skimmers both read this paragraph and stop.
+           It should stand on its own if quoted. -->
+      <p class="article-answer"><strong>The short answer:</strong> {{ONE PARAGRAPH, 40 to 70 words, that answers the title directly.}}</p>
+
+      <h2>{{SECTION HEADING: a verdict, not a topic}}</h2>
+      <p>{{Body. Name the popular view, then its cost. Cite inline as (Author, Year) and list in Sources.}}</p>
+
+      <!-- Pull-figure: a number plus its consequence. Only with a [pulled] figure, never from memory. -->
+      <p class="pull">{{A number and what it means, repeated from the prose above.}}</p>
+
+      <h2>{{SECTION HEADING}}</h2>
+      <p>{{Body.}}</p>
+
+      <!-- Optional practical list: use only where the content is genuinely a list. -->
+      <h2>{{What to do with this}}</h2>
+      <ol>
+        <li><strong>{{Move}}.</strong> {{One or two sentences.}}</li>
+        <li><strong>{{Move}}.</strong> {{One or two sentences.}}</li>
+      </ol>
+
+      <p>{{Close: one line that reuses the topic.}}</p>
+
+      <section class="sources" aria-labelledby="sources-h">
+        <h2 id="sources-h">Sources</h2>
+        <ol>
+          <li>{{Author, A. &amp; Author, B. (Year). Title. <em>Journal</em>, vol(issue), pages. <a href="https://doi.org/{{DOI}}">doi:{{DOI}}</a>}}</li>
+        </ol>
+      </section>
+
+      <aside class="author-box" aria-label="About the author">
+        <img src="/assets/keith-photo.jpg" alt="" width="832" height="1248" loading="lazy">
+        <div>
+          <p class="author-name">Dr Keith O'Brien</p>
+          <p>Psychologist and executive coach with a PhD in the psychology of decision-making. Trained at Henley Business School; coaches senior leaders and business owners through transition, change and AI disruption.</p>
+          <p><a href="/#about">More about Keith</a></p>
+        </div>
+      </aside>
+
+    </div>
+  </article>
+
+  <!-- ====================== FINAL CTA (same as homepage) ====================== -->
+  <section class="cta section-dark">
+    <div class="wrap narrow centered">
+      <h2>{{CTA HEADING tied to the article, or keep: Ready to find out what coaching could do for&nbsp;you?}}</h2>
+      <p class="cta-sub">Start with a free 30-minute discovery call. No commitment required.</p>
+      <p><a class="btn btn-primary btn-large" href="https://calendar.app.google/C1CwyNU5dZQMs4tZA" target="_blank" rel="noopener noreferrer">Book a discovery call</a></p>
+      <p class="cta-email">Or email: <a href="mailto:keith@adaptableminds.ai">keith@adaptableminds.ai</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p>© 2026 Keith O'Brien. All rights reserved. Coaching is delivered through Acla&iacute; Ltd (company no. 16629283).</p>
+    <a href="https://www.linkedin.com/in/keithmobrien/" target="_blank" rel="noopener noreferrer" aria-label="Keith O'Brien on LinkedIn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.55C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+    </a>
+  </div>
+</footer>
+
+<script src="/site.js" defer></script>
+</body>
+</html>
