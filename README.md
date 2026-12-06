@@ -17,7 +17,7 @@ Push to `main`. GitHub Pages serves the repo root. That's it.
 | ACC awarded | Swap 'completing the Professional Certificate…' / 'completing my ICF accreditation' wording in About + FAQ; consider adding the ACC badge to `.badges` and the credentials strip |
 | Information for Clients PDF | Replace `assets/Information-for-Clients.pdf` (same filename; the discovery-call booking description links to it). Source and builder live in the Dex vault: `Client_Pack/Information_For_Clients_source.html` |
 | Lead magnet PDF | Replace `assets/first-90-days-with-ai.pdf` (keep the filename, or update the link in `#guide`) |
-| New article/insight pages | Create `insights/slug/index.html` reusing the head + nav + footer; add to `sitemap.xml`. Pattern intended for repurposing LinkedIn pillar content |
+| New article/insight pages | Copy `insights/_template/` to `insights/<slug>/` and follow the checklist in its opening comment (placeholders, noindex, `sitemap.xml`, `llms.txt`). Article styles are the "Insight articles" block in `styles.css`. Pattern intended for repurposing LinkedIn pillar content |
 | Analytics | Uncomment the Cloudflare beacon in `<head>`, add token |
 | OG image | Regenerate from the og.html template (Dex has it) → `assets/og-image.png`, 1200×630 |
 
