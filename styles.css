@@ -308,8 +308,11 @@ h3 { font-size: 1.25rem; margin-bottom: 0.6rem; }
   border-top: 3px solid var(--brass); padding-top: 0.8rem;
 }
 
-/* ---------- Quotes (dormant until real testimonials) ---------- */
-.quote-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.8rem; }
+/* ---------- Quotes ---------- */
+.quote-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.8rem; }
+.quote-feature { grid-column: 1 / -1; max-width: 44rem; margin: 0 auto 0.8rem; text-align: center; }
+.quote-feature blockquote { font-family: var(--serif); font-size: clamp(1.35rem, 3vw, 1.75rem); line-height: 1.4; color: var(--ink); margin-bottom: 0.8rem; }
+.quote-feature figcaption { font-size: 0.9rem; color: var(--text-muted); }
 .quote-card {
   background: #FDFBF6; border: 1px solid var(--line); border-radius: var(--radius);
   padding: 2rem;
