@@ -283,6 +283,16 @@ h3 { font-size: 1.25rem; margin-bottom: 0.6rem; }
 .fees-terms a { color: var(--brass-deep); }
 .fee-card a { color: var(--brass-deep); }
 
+.fees-sub { margin: 0 0 1.4rem; font-size: 1.45rem; }
+.fee-cards + .fees-sub { margin-top: 4.5rem; }
+.fees-lede a { color: var(--brass-deep); }
+
+/* ---------- Teams page ---------- */
+.table-wrap { overflow-x: auto; }
+.plain-table { width: 100%; border-collapse: collapse; }
+.plain-table th, .plain-table td { text-align: left; vertical-align: top; padding: 0.9rem 1rem 0.9rem 0; border-bottom: 1px solid var(--line); }
+.plain-table th { font-family: var(--serif); color: var(--ink); }
+
 /* ---------- Lead magnet ---------- */
 .magnet-inner {
   display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);

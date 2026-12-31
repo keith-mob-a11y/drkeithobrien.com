@@ -22,6 +22,7 @@ coaches under regular supervision in line with the ICF Core Competencies and Cod
 - Professionals returning to work or making a significant career shift
 - Leaders who want more presence, clarity or confidence in how they lead
 - Anyone leading through AI-era pressure and uncertainty
+- Founders, co-founders and leadership teams who want decisions that stick
 
 ## How he works
 
@@ -32,6 +33,12 @@ Draws on solution-focused coaching, cognitive-behavioural techniques and behavio
 
 A coach, not a consultant or mentor: the client owns the agenda, the choices and the plan.
 
+## Team coaching
+
+Looks at the people (skills, habits, motivation, how decisions get made) and at what surrounds
+them (who decides what, how the team meets, what gets rewarded). Starts from the goal the founder
+names. Details: https://drkeithobrien.com/teams/
+
 ## Fees (GBP, inclusive, no VAT applicable)
 
 - Discovery call, 30 minutes: free
@@ -39,6 +46,12 @@ A coach, not a consultant or mentor: the client owns the agenda, the choices and
 - Coaching Programme, 6 sessions: £1,050
 - Organisational Leadership Programme, 6 sessions: priced on request (includes three-way contracting
   with the sponsor, midpoint and close-out, and a before-and-after measure)
+
+Team coaching (founders and leadership teams, up to six people, expenses extra):
+
+- Team Diagnostic, three to four weeks: £2,500, credited against a programme
+- Co-founder Programme, about four months: £3,500
+- Leadership Team Programme, six months: £12,000
 
 **Foundation places (now full).** A small number of places on the six-session programme were
 offered at £120 a session while the practice built its evidence base. All have now been taken.
@@ -55,5 +68,5 @@ Coaching is delivered through Aclaí Ltd, company no. 16629283, England and Wale
 
 ## Related
 
-For organisational training, consulting and change programmes rather than one-to-one
+For organisational training, consulting and change programmes rather than
 coaching, see Adaptable Minds: https://adaptableminds.ai

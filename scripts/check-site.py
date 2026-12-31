@@ -15,7 +15,7 @@ Checks, each of which has caught or would have caught a real mistake:
      range, the foundation-place price and the organisational "on request" wording.
   3. Each FAQ answer in the visible page matches its JSON-LD answer.
   4. Booking links are identical everywhere they appear.
-  5. No "chartered" and no 2,500 or 2500 in any published text file.
+  5. No "chartered" and no price on the organisational programme.
   6. No em-dashes in visible copy, meta text, JSON-LD text or llms.txt.
 
 Exit status: 0 all pass, 1 a check failed (2 in --hook mode, so Claude sees the report).
@@ -240,12 +240,12 @@ def run_checks(root: pathlib.Path):
         if not path.exists():
             continue
         text = path.read_text(encoding="utf-8")
-        for pattern, label in ((r"chartered", "'chartered'"), (r"2,500|2500", "'2,500' or '2500'")):
+        for pattern, label in ((r"chartered", "'chartered'"), (r"Leadership Programme[^\n<]{0,200}£2,500", "a price on the organisational programme")):
             if re.search(pattern, text, re.I):
                 bad(f"Banned wording: {label} appears in {name}")
                 banned_problems += 1
     if not banned_problems:
-        ok("No 'chartered' and no 2,500 in the published files")
+        ok("No 'chartered' and no organisational programme price in the published files")
 
     # 6. No em-dashes in copy
     parser = Visible()
